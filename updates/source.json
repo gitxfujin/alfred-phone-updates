@@ -21,12 +21,24 @@
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Notify Alfred when you leave or return home, including while the app is in the background. Only home/away is sent.",
-          "NSLocationWhenInUseUsageDescription": "Set your home area on this iPhone. Coordinates are not sent to Alfred.",
-          "NSMicrophoneUsageDescription": "Speak your request to Alfred when you tap the microphone.",
-          "NSSpeechRecognitionUsageDescription": "Convert your spoken request into text to send to Alfred."
-        }
+        "privacy": [
+          {
+            "name": "LocationAlwaysAndWhenInUse",
+            "usageDescription": "Notify Alfred when you leave or return home, including while the app is in the background. Only home/away is sent."
+          },
+          {
+            "name": "LocationWhenInUse",
+            "usageDescription": "Set your home area on this iPhone. Coordinates are not sent to Alfred."
+          },
+          {
+            "name": "Microphone",
+            "usageDescription": "Speak your request to Alfred when you tap the microphone."
+          },
+          {
+            "name": "SpeechRecognition",
+            "usageDescription": "Convert your spoken request into text to send to Alfred."
+          }
+        ]
       }
     }
   ],
