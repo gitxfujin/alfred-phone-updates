@@ -10,11 +10,11 @@
       "iconURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/icon.jpg",
       "versions": [
         {
-          "version": "0.1.10",
-          "buildVersion": "11",
-          "date": "2026-12-06T03:52:00+08:00",
-          "downloadURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/Alfred-4d9f42fa6e817fcd553c60803421af8b79183be6d730a20f0d7d5f63714cdb8d.ipa",
-          "size": 635736,
+          "version": "0.1.12",
+          "buildVersion": "13",
+          "date": "2026-12-06T07:23:50+08:00",
+          "downloadURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/Alfred-a99b10167f513d562c0f6369fbb9796b77a09b6fe6bd77f3178c6f8f4b4391c8.ipa",
+          "size": 713773,
           "minOSVersion": "16.0",
           "localizedDescription": "Alfred Desktop-approved native companion release."
         }
@@ -22,7 +22,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "Use the camera flashlight when you explicitly ask Alfred to turn it on. No photos or video are captured.",
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Notify Alfred when you leave or return home, including while the app is in the background. Only home/away is sent.",
           "NSLocationWhenInUseUsageDescription": "Set your home area on this iPhone. Coordinates are not sent to Alfred.",
           "NSMicrophoneUsageDescription": "Speak your request to Alfred when you tap the microphone.",
