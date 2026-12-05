@@ -1,2 +1,3 @@
-# alfred-phone-updates
-Alfred Desktop-approved iPhone companion release feed. No credentials or private source.
+# Alfred phone updates
+
+Only Alfred Desktop-approved release packages and public metadata are published here. Native installation still uses Apple signing through AltStore/AltServer.

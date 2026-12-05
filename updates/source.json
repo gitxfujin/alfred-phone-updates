@@ -1,0 +1,35 @@
+{
+  "name": "Alfred Desktop Releases",
+  "identifier": "com.personal.alfred.desktop-releases",
+  "apps": [
+    {
+      "name": "Alfred",
+      "bundleIdentifier": "com.personal.alfred.companion",
+      "developerName": "Alfred",
+      "localizedDescription": "Native iPhone companion. Updates are released through Alfred Desktop.",
+      "iconURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/icon.jpg",
+      "versions": [
+        {
+          "version": "0.1.8",
+          "buildVersion": "9",
+          "date": "2026-12-06T02:47:24+08:00",
+          "downloadURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/Alfred-2809f0c04b077944bcd25493be8c270d9ca923d56d462c927ea08fea426d3e5e.ipa",
+          "size": 618997,
+          "minOSVersion": "16.0",
+          "localizedDescription": "Alfred Desktop-approved native companion release."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Use the camera flashlight when you explicitly ask Alfred to turn it on. No photos or video are captured.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Notify Alfred when you leave or return home, including while the app is in the background. Only home/away is sent.",
+          "NSLocationWhenInUseUsageDescription": "Set your home area on this iPhone. Coordinates are not sent to Alfred.",
+          "NSMicrophoneUsageDescription": "Speak your request to Alfred when you tap the microphone.",
+          "NSSpeechRecognitionUsageDescription": "Convert your spoken request into text to send to Alfred."
+        }
+      }
+    }
+  ],
+  "news": []
+}
