@@ -10,11 +10,11 @@
       "iconURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/icon.jpg",
       "versions": [
         {
-          "version": "0.1.16",
-          "buildVersion": "17",
-          "date": "2026-12-06T17:29:06+08:00",
-          "downloadURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/Alfred-972866fc61a948c0740c2bfb987c5260e317ab39d61c5da15939ec8accaee3c9.ipa",
-          "size": 782783,
+          "version": "0.1.17",
+          "buildVersion": "18",
+          "date": "2026-12-06T17:52:24+08:00",
+          "downloadURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/Alfred-91a48b90d51004e6499def23eea20f2ea1c9347390707f46b71c5ad8b7531afb.ipa",
+          "size": 842905,
           "minOSVersion": "16.0",
           "localizedDescription": "Alfred Desktop-approved native companion release."
         }
@@ -32,11 +32,11 @@
           },
           {
             "name": "LocationAlwaysAndWhenInUse",
-            "usageDescription": "Notify Alfred when you leave or return home, including while the app is in the background. Only home/away is sent."
+            "usageDescription": "Continue your opted-in GPS tracking and home/away monitoring while Alfred is in the background. Only enabled GPS sharing sends your latest fix to your paired PC."
           },
           {
             "name": "LocationWhenInUse",
-            "usageDescription": "Set your home area on this iPhone. Coordinates are not sent to Alfred."
+            "usageDescription": "Show and record your own location in Alfred GPS and set your home area. Sharing GPS with your paired PC is a separate opt-in."
           },
           {
             "name": "Microphone",
