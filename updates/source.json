@@ -10,11 +10,11 @@
       "iconURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/icon.jpg",
       "versions": [
         {
-          "version": "0.1.15",
-          "buildVersion": "16",
-          "date": "2026-12-06T16:16:01+08:00",
-          "downloadURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/Alfred-ad0e5f78380425b6a07bf858165c3c7db031ee661bd8a1a2031d5c650dcd5bce.ipa",
-          "size": 743412,
+          "version": "0.1.16",
+          "buildVersion": "17",
+          "date": "2026-12-06T17:29:06+08:00",
+          "downloadURL": "https://raw.githubusercontent.com/gitxfujin/alfred-phone-updates/main/updates/Alfred-972866fc61a948c0740c2bfb987c5260e317ab39d61c5da15939ec8accaee3c9.ipa",
+          "size": 782783,
           "minOSVersion": "16.0",
           "localizedDescription": "Alfred Desktop-approved native companion release."
         }
